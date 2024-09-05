@@ -5,14 +5,18 @@ El proyecto a desarrollar tiene como objetivo principal ofrecer una solución ef
 
 A continuación se enlistan los principales objetivos del proyecto a realizar:
 
-- Desarrollo de una plataforma web para la creación y distribución de boletines relacionados al sector agro y agroindustrial.
+- Desarrollo de una plataforma web multiplataforma para la creación y distribución de boletines relacionados al sector agro y agroindustrial.
 - Implementación de IA dentro de la plataforma.
-- Utilizar almacenamiento hibrido
+- Optimización de la infraestructura de servidores (emplear 3 servidores: balanceador de carga, servidor web y servidor de base de datos)
+- Implementar un sistema de almacenamiento hibrido.
+- Garantizar la escalabilidad y el rendimiento de la plataforma web
 
 
 Se enlistan los siguientes criterios de éxito que se busca lograr al finalizar el proyecto:
 
 - Compatibilidad multiplataforma: La plataforma web tiene que poder ser accesible para cualquier usuario en la mayoría de dispositivo.
-- Implementación de la IA: El sistema integrar una IA que sea capaz de hacer una selección de noticias relevantes para un amplio público.
-- Escalabilidad: La plataforma debe ser capaz de poder manejar una gran cantidad de usuarios y noticias sin afectar significativamente el rendimiento.
+- Eficiencia y productividad de la IA: El sistema logra integrar una IA que sea capaz de hacer una selección de noticias relevantes para un amplio público.
+- Almacenamiento hibrido: Se utiliza almacenamiento local y almacenamiento en la nube.
+- Escalabilidad: La plataforma es capaz de poder manejar una gran cantidad de usuarios y noticias sin afectar significativamente el rendimiento.
 - Interfaz amigable para el usuario: La interfaz de la plataforma resulta fácil de utilizar.
+- Cumplimiento de plazos: El proyecto se entrega dentro de los tiempos estipulados.
