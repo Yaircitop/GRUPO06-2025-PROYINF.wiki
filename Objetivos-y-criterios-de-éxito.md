@@ -15,7 +15,7 @@ A continuación se enlistan los principales objetivos del proyecto a realizar:
 Se enlistan los siguientes criterios de éxito que se busca lograr al finalizar el proyecto:
 
 - Compatibilidad multiplataforma: La plataforma web tiene que poder ser accesible para cualquier usuario en la mayoría de dispositivo.
-- Eficiencia y productividad de la IA: El sistema logra integrar una IA que sea capaz de hacer una selección de noticias relevantes para un amplio público.
+- Eficiencia y productividad de la IA: El sistema logra integrar una IA que sea capaz de hacer una selección de noticias relevantes, según un criterio previamente establecido, para un amplio público.
 - Almacenamiento hibrido: Se utiliza almacenamiento local y almacenamiento en la nube.
 - Escalabilidad: La plataforma es capaz de poder manejar una gran cantidad de usuarios y noticias sin afectar significativamente el rendimiento.
 - Interfaz amigable para el usuario: La interfaz de la plataforma resulta fácil de utilizar.
