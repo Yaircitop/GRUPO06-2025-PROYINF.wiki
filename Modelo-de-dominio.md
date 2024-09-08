@@ -65,21 +65,21 @@ Biblioteca_digital_FIA:
 - tipo_contenido: Tipo de información que se encuentra dentro de una biblioteca.
 - cantidad_fuentes_disp: Cantidad de fuentes disponibles en la biblioteca.
 
-
+.
 Fuentes - Biblioteca_digital_FIA
 
 muchas fuentes puede estar en  una biblioteca
 
 una biblioteca puede contener muchas fuentes.
 
-
+.
 
 IA_generativa_boletines  — Fuentes
 
 una IA puede utilizar muchas fuentes 
 
 muchas fuentes pueden ser utilizadas por una IA
-
+.
 
 
 Unidad_de_informacion — IA_generativa_boletines
@@ -88,7 +88,7 @@ La U. de informacion puede pedir solicitar la creacion de varios boletines
 
 varios boletines pueden ser solicitados 
 
-
+.
 
 Unidad_de_informacion — Ministerio_agricultura
 
@@ -96,7 +96,7 @@ El ministerio solicita un boletin a la unidad de informacion
 
 La unidad de informacion recepciona la solicitud del ministerio de agricultura
 
-
+.
 
 IA_generativa_boletines — Grupo_editores
 
@@ -104,13 +104,13 @@ Una IA envia boletines a el grupo de editores
 
 El grupo de editores recibe boletines de una ia
 
-
+.
 
 Grupo_editores —> se aprueba el boletin / si —> Boletin (se crea el boletin)
 
 sino, se manda a recorregir a la Unidad_de_informacion
 
-
+.
 
 Boletin — Usuarios
 
