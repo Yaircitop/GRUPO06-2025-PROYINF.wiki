@@ -80,6 +80,7 @@ IA_generativa_boletines  — Fuentes
 una IA puede utilizar muchas fuentes 
 
 muchas fuentes pueden ser utilizadas por una IA
+
 .
 
 
