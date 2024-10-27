@@ -5,6 +5,6 @@
 ## Diagrama de secuencia HU-003: Revisión de un boletín preliminar
 ![Diagrama de secuencia](https://github.com/user-attachments/assets/9532e365-77e9-46fb-bac6-39a7b0f2531b)
 ## Diagrama de secuencia HU:004: Filtrar Boletines
--png-
+![HU004FiltraroBoletines](https://github.com/user-attachments/assets/78d0bf0b-00c8-4a51-bce6-abb770af405e)
 ## Diagrama de secuencia HU-006: Boletines Destacados
 ![HU6DestacarBoletines](https://github.com/user-attachments/assets/735397ae-88ba-4e0b-b98b-fed1c5cebd0f)
