@@ -9,6 +9,23 @@ Es posible interactuar con la API de OpenAI a través de la libreria oficial de 
 pip install openai
 ```
 
+La API de OpenAI utiliza claves de API para autenticación, esta se debe configurar en `_\backend\backend\settings.py` y debe escribir la siguiente línea de codigo:
+```python
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
+```
+Esta clave debe ser referenciada en `_\backend\crear_boletin\utils.py`, de la siguiente forma:
+```python
+import openai
+
+[...]
+
+openai.api_key = settings.OPENAI_API_KEY
+```
+Además se debe definir el modelo de OpenAI que se usará, lo que debe hacerse en `_\backend\backend\settings.py` y debe escribir la siguiente línea de codigo:
+```python
+OPENAI_MODEL = "gpt-3.5-turbo"
+```
+
 # Descripción de los servicios de la API
 
 ## Subida de Noticias y Filtrado
