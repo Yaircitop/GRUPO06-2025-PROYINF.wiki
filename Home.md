@@ -6,3 +6,4 @@ Los elementos trabajados son los siguientes:
 * [Diagramas de secuencia](Diagramas-de-secuencia)
 * [Servicios](Servicios)
 * [Resultados finales](Resultados-finales)
+* [Riesgos: descripción y clasificación] (Riesgos-descripción-y-clasificación)
