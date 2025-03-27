@@ -1,4 +1,4 @@
-# Wiki Grupo 11
+# Wiki Grupo 06
 Los elementos trabajados son los siguientes:
 * [Objetivos y criterios de éxito](Objetivos-y-criterios-de-éxito)
 * [Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
