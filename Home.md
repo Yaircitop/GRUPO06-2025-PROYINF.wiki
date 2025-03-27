@@ -6,4 +6,4 @@ Los elementos trabajados son los siguientes:
 * [Diagramas de secuencia](Diagramas-de-secuencia)
 * [Servicios](Servicios)
 * [Resultados finales](Resultados-finales)
-* [Riesgos: descripción y clasificación](Riesgos:-descripción-y-clasificación)
+* [Riesgos: descripción y clasificación](https://github.com/Yaircitop/GRUPO11-2024-PROYINF/wiki/Riesgos:-descripci%C3%B3n-y-clasificaci%C3%B3n)
