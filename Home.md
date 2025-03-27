@@ -8,6 +8,6 @@ Los elementos trabajados son los siguientes:
 * [Servicios](Servicios)
 * [Resultados finales](Resultados-finales)
 ## 2025
-* [Autoevaluación del estado del proyecto](https://github.com/Yaircitop/GRUPO11-2024-PROYINF/wiki/Riesgos:-descripci%C3%B3n-y-clasificaci%C3%B3n)
+* [Autoevaluación del estado del proyecto](https://github.com/Yaircitop/GRUPO06-2025-PROYINF/wiki/Autoevaluaci%C3%B3n-del-estado-del-proyecto)
 * [Alphas prioritarios](Alphas-Prioritarios)
 * [Riesgos: descripción y clasificación](https://github.com/Yaircitop/GRUPO11-2024-PROYINF/wiki/Riesgos:-descripci%C3%B3n-y-clasificaci%C3%B3n)
