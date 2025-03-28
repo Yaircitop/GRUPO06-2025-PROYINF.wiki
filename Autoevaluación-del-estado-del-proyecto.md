@@ -2,7 +2,7 @@ Refiriéndose a los estados para cada Alpha de acuerdo a la "Autoevaluación del
 
 | Tarjeta  | Justificación  |
 |----------|---------------|
-| ![Imagen](https://github.com/user-attachments/assets/e0372293-0779-4528-87fc-f3c3955acbd1) | La oportunidad ha sido identificada con claridad, y el problema que se busca solucionar está bien fundamentado. Se han establecido los beneficios esperados y los indicadores de éxito. |
+| ![Imagen](https://github.com/user-attachments/assets/b61b22a9-2562-4700-9cb2-1d731a3d8e7a) | La oportunidad ha sido identificada con claridad, y el problema que se busca solucionar está bien fundamentado. Se han establecido los beneficios esperados y los indicadores de éxito. |
 
 
 | Tarjeta                                                                                                   | Justificación                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
