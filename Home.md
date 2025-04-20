@@ -6,6 +6,7 @@ Los elementos trabajados son los siguientes:
 * [Riesgos: descripción y clasificación](https://github.com/Yaircitop/GRUPO11-2024-PROYINF/wiki/Riesgos:-descripci%C3%B3n-y-clasificaci%C3%B3n)
 * [Actores Relevantes](https://github.com/Yaircitop/GRUPO06-2025-PROYINF/wiki/Actores-Relevantes)
 * [Diagrama de Contexto](https://github.com/Yaircitop/GRUPO06-2025-PROYINF/wiki/Diagrama-de-Contexto)
+* [Modelo de dominio)(https://github.com/Yaircitop/GRUPO06-2025-PROYINF/wiki/Modelo-de-dominio)
 ## 2024
 * [Objetivos y criterios de éxito](Objetivos-y-criterios-de-éxito)
 * [Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
