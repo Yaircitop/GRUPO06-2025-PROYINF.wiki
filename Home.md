@@ -8,6 +8,7 @@ Los elementos trabajados son los siguientes:
 * [Actores Relevantes](https://github.com/Yaircitop/GRUPO06-2025-PROYINF/wiki/Actores-Relevantes)
 * [Diagrama de Contexto](https://github.com/Yaircitop/GRUPO06-2025-PROYINF/wiki/Diagrama-de-Contexto)
 * [Modelo de dominio](Modelo-de-Dominio-2025)
+* [Estimaciones esfuerzo necesario](Estimaciones)
 ## 2024
 * [Objetivos y criterios de éxito](Objetivos-y-criterios-de-éxito)
 * [Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
