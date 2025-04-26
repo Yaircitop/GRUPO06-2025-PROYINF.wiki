@@ -66,6 +66,7 @@ Se le asigna 13 Story Points a la HU004
 Las estimaciones iniciales fueron dispares, reflejando diferentes interpretaciones del alcance. Mientras un integrante la consideró de baja complejidad, otro la estimó como de dificultad media y otro como un desafío considerable. Se evaluaron aspectos relevantes para su implementación, concluyendo que la estimación óptima es 8.
 
 Se le asignan 8 story Points a la HU005
+
 ---
 
 ### Estimaciones finales:
