@@ -30,7 +30,6 @@ Debido a la forma de trabajar tanto el Registro como el Login (que en casos corr
 | `{'email': 'test@test.cl','password': 'test','run': '1.111.111-1'}` |
 | **Salida esperada**                |
 | - Error de registro                |
-| - Error: "Run ya existente." |
 | **Contexto de ejecución**          |
 | - Usuario intenta registrar un RUN ya existente en la base de datos |
 
