@@ -9,6 +9,7 @@ Los elementos trabajados son los siguientes:
 * [Diagrama de Contexto](https://github.com/Yaircitop/GRUPO06-2025-PROYINF/wiki/Diagrama-de-Contexto)
 * [Modelo de dominio](Modelo-de-Dominio-2025)
 * [Estimaciones esfuerzo necesario](Estimaciones)
+* [Pruebas Unitarias](https://github.com/Yaircitop/GRUPO06-2025-PROYINF/wiki/Pruebas-unitarias)
 ## 2024
 * [Objetivos y criterios de éxito](Objetivos-y-criterios-de-éxito)
 * [Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
