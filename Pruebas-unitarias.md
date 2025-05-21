@@ -12,6 +12,26 @@ Se realizaron casos de prueba sobre las componentes de Registro y Login de nuest
 - Correcto = ```python {'email': 'testvalido@test.cl','password': 'test','run': "6.666.666-6"'}```
 - Incorrecto = ```python {'email': 'test@test.cl','password': 'test','run': '1.111.111-1'}```
 
+| Caso de prueba 1: Registro Correcto |
+|----------------------------------|
+| **Input**                        |
+| `{'email': 'testvalido@test.cl','password': 'test','run': '6.666.666-6'}` |
+| **Salida esperada**              |
+| - Redirección a home             |
+| - Usuario agregado correctamente a la Base de datos |
+| **Contexto de ejecución**        |
+| - Se registra un nuevo usuario en el sistema|
+
+| Caso de prueba 2: Login Incorrecto |
+|------------------------------------|
+| **Input**                          |
+| `{'email': 'test@test.cl','password': 'test','run': '1.111.111-1'}` |
+| **Salida esperada**                |
+| - Error de registro                |
+| - Error: "Run ya existente." |
+| **Contexto de ejecución**          |
+| - Usuario intenta registrar un RUN ya existente en la base de datos |
+
 #### Resultados
 
 
