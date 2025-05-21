@@ -5,7 +5,7 @@ Se realizaron casos de prueba sobre las componentes de Registro y Login de nuest
 Debido a la forma de trabajar tanto el Registro como el Login (que en casos correcto se redirige a la pagina principal) el codigo valido es el 302 puesto que redirige a otra pagina y para casos incorrecto el codigo valido es el 200 puesto que no cambia nada dentro de la API mas alla de una confirmacion de  estado
 
 ### Endpoint 1: [Registro](https://github.com/Yaircitop/GRUPO06-2025-PROYINF/blob/MongoDB-Reversion/test/register_test.py) 
-** Notar que debido a problemas con el desarollo de la rama principal , estas pruebas fueron hechas en una rama alternativa donde se migro desde postgres a MongoDB para un manejo correcto de creacion y comprobacion de nuevos usuarios **
+**** Notar que debido a problemas con el desarollo de la rama principal , estas pruebas fueron hechas en una rama alternativa donde se migro desde postgres a MongoDB para un manejo correcto de creacion y comprobacion de nuevos usuarios ****
 #### Casos de prueba
 - Registro Correcto (Usuario Nuevo)
 - Registro Incorrecto (Run ya existente)
