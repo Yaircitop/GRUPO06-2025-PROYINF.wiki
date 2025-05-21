@@ -5,15 +5,15 @@ Se realizaron casos de prueba sobre las componentes de Registro y Login de nuest
 ### Endpoint 1: [Registro]() 
 
 #### Casos de prueba
-- Registro Correcto
-- Registro Incorrecto
+- Registro Correcto (Usuario Nuevo)
+- Registro Incorrecto (Run ya existente)
 
 #### Dataset
 - Correcto = ```python {'username': 'usuario@correo.com', 'password': 'contraseñaCorrecta123'}```
 - Incorrecto = ```python {'username': 'usuario@correo.com', 'password': ''}```
 
 #### Resultados
-![test_login](https://github.com/user-attachments/assets/bdc8c1dc-2607-4ebc-9b98-2f510119399b)
+
 
 ### Enpoint 2: [Login](https://github.com/Yaircitop/GRUPO06-2025-PROYINF/blob/main/pagina/backend/test/test_login.py)
 #### Casos de prueba
