@@ -2,7 +2,7 @@
 
 Se realizaron casos de prueba sobre las componentes de Registro y Login de nuestro proyecto , con el fin de demostrar y comprobar el correcto funcionamiento de las respectivas componentes. Con respecto a lo anterior se utilizaron los respectivos endpoints para realizar las pruebas con el framework unittest.
 
-### Endpoint 1: [Registro]() 
+### Endpoint 1: [Registro](https://github.com/Yaircitop/GRUPO06-2025-PROYINF/blob/MongoDB-Reversion/test/register_test.py) 
 
 #### Casos de prueba
 - Registro Correcto (Usuario Nuevo)
@@ -33,6 +33,7 @@ Se realizaron casos de prueba sobre las componentes de Registro y Login de nuest
 | - Usuario intenta registrar un RUN ya existente en la base de datos |
 
 #### Resultados
+![Resultados_Test_Registro](https://github.com/user-attachments/assets/abb67ca5-3826-4ed1-8204-c1421468814c)
 
 
 ### Enpoint 2: [Login](https://github.com/Yaircitop/GRUPO06-2025-PROYINF/blob/main/pagina/backend/test/test_login.py)
