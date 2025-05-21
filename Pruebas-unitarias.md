@@ -19,4 +19,5 @@ Se realizaron casos de prueba sobre las componentes de Registro y Login de nuest
 
 ![Tabla test_login](https://github.com/user-attachments/assets/6cf18d23-8621-455a-a8a4-b2f472ff8290)
 
-#### 
+#### Resultados
+![test_login](https://github.com/user-attachments/assets/bdc8c1dc-2607-4ebc-9b98-2f510119399b)
