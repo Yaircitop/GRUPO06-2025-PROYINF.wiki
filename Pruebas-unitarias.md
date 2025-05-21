@@ -9,8 +9,8 @@ Se realizaron casos de prueba sobre las componentes de Registro y Login de nuest
 - Registro Incorrecto (Run ya existente)
 
 #### Dataset
-- Correcto = ```python {'username': 'usuario@correo.com', 'password': 'contraseñaCorrecta123'}```
-- Incorrecto = ```python {'username': 'usuario@correo.com', 'password': ''}```
+- Correcto = ```python {'email': 'testvalido@test.cl','password': 'test','run': "6.666.666-6"'}```
+- Incorrecto = ```python {'email': 'test@test.cl','password': 'test','run': '1.111.111-1'}```
 
 #### Resultados
 
