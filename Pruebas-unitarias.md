@@ -8,6 +8,13 @@ Se realizaron casos de prueba sobre las componentes de Registro y Login de nuest
 - Registro Correcto
 - Registro Incorrecto
 
+#### Dataset
+- Correcto = ```python {'username': 'usuario@correo.com', 'password': 'contraseñaCorrecta123'}```
+- Incorrecto = ```python {'username': 'usuario@correo.com', 'password': ''}```
+
+#### Resultados
+![test_login](https://github.com/user-attachments/assets/bdc8c1dc-2607-4ebc-9b98-2f510119399b)
+
 ### Enpoint 2: [Login](https://github.com/Yaircitop/GRUPO06-2025-PROYINF/blob/main/pagina/backend/test/test_login.py)
 #### Casos de prueba
 - Login Correcto (Contraseña Correcta)
