@@ -10,6 +10,7 @@ Los elementos trabajados son los siguientes:
 * [Modelo de dominio](Modelo-de-Dominio-2025)
 * [Estimaciones esfuerzo necesario](Estimaciones)
 * [Pruebas Unitarias](https://github.com/Yaircitop/GRUPO06-2025-PROYINF/wiki/Pruebas-unitarias)
+* [Evaluación de la Arquitectura](https://github.com/Yaircitop/GRUPO06-2025-PROYINF/wiki/Evaluaci%C3%B3n-de-la-Arquitectura)
 ## 2024
 * [Objetivos y criterios de éxito](Objetivos-y-criterios-de-éxito)
 * [Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
