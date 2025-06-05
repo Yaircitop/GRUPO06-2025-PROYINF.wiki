@@ -79,3 +79,24 @@ El concern específico asociado a este atributo es **Authorization**, ya que def
 1. La necesidad de contemplar diferentes vistas dependiendo del rol puede generar una base de código mucho mas extensa y mayores dependencias implicando una mayor dificultad de mantenimiento y mejora a futuro
 
 2. Las funcionalidad incorporadas deberán ser probadas para cada rol existente en el sistema , lo que aumenta los tiempos , tipos y costos de pruebas.
+
+# Iteración de HU's
+En correspondencia a lo desarrollado en base a la experiencia de pruebas diseñadas e implementadas en el Hito 3, así como de la evaluación de la arquitectura aplicada a las HU's desarrolladas en el Hito 2 y 3: Se procede con la explicación, justificación e implementación de los siguientes _rationales_.
+
+## Concern y Trade-off aplicados a nuestro contexto
+### Concern:
+* Como grupo adoptamos la práctica de trabajar cada módulo de manera independiente, se puede observar en el código fuente de nuestro proyecto la existencia de diferentes carpetas con sus respectivos archivos .py correspondientes. Esto nos ha permitido mantener organización y sobre todo una alta capacidad de modificación, las HU's trabajadas y las pruebas unitarias realizadas no comprometían riesgo al resto de funciones dentro de la página.
+
+* Priorizamos mantener una interfaz lo más simple y semejante a la de la propia FIA, todo esto con el fin de no comprometer la experiencia de usuario lograda por la organización pre asociación con la universidad. Respecto a las HU's: para la clasificación de información optamos por una interfaz intuitiva y con instrucciones de uso sobre la barra de búsqueda, para el sistema de roles y permisos modificamos cada interfaz dependiendo del respectivo rol que tenga la persona identificada, el mayor contra que observamos al momento de este análisis son las bajas opciones de accesibilidad presentes por el momento.
+
+* Los mecanismo de autorización implementados se dividen en dos: identificación dentro de la página e identificación por la propia organización. Esto lo realizamos considerando que el personal con mayor control y poder sobre la página será el ÚNICO encargado de modificar los roles y permisos a través de la base de datos de los usuarios registrados, para posteriormente que estos puedan identificarse accediendo al login dentro de la página y tengan habilitadas las funcionalidades correspondientes. Se considera pertinente actualizar la HU correspondiente, haciendo explícito lo anteriormente nombrado.
+
+### Trade-off:
+* Si bien se cuenta con sólo una capa de identificación e autenticación, se considera como suficiente por parte de la organización FIA, dentro de los requerimientos solicitados no se hace hincapié en otro nivel de autenticación, por ejemplo, evaluar si son personas reales o bots. Por esta misma razón y priorizando la sencillez para el usuario lector común nuestras HU's ni pruebas consideran la opción de ataques por parte de bots. Este es un punto clave que debería ser tratado con los stakeholders si buscan en un futuro aumentar su público objetivo.
+
+* La alta demanda en poco margen de tiempo ha comprometido que muchas funcionalidades del proyecto sean vagamente probadas, además de que sólo localmente, aún no se confirmado el rendimiento del proyecto desplegado en un servidor real. La priorización de límites de entrega ha producido segmentos de código fuente con alto riesgo de errores humanos que pueden desembocar en una falla de software a largo plazo.
+
+* Los requerimientos iniciales solicitados en este proyecto contemplaban una gran gama de funcionalidades, es decir, se barajaban muchas utilidades que si bien funcionaban como módulos independientes, la capacidad de escalabilidad en su conjunto se veía comprometida. A mayor cantidad de aplicaciones dentro de la página, menor era el porcentaje de pulimiento que se le podía entregar a cada una. Se prioriza la efectiva mantención antes que la cantidad de opciones.
+
+* La importancia de tener una base sólida en la cual comenzar el desarrollo de este proyecto se ve directamente reflejado en este punto. La definición de roles, funcionalidades y público objetivo en una etapa inicial permite la construcción de una arquitectura un tanto compleja pero con opciones de evolución. La adopción de separar funcionalidades en módulos conlleva a que el código sea manipulado por un desarrollador con habilidades/conocimientos intermedios, y que entienda la arquitectura. Como equipo se espera que el equipo informático de FIA sepa cómo llevar a cabo nuevos requerimientos o por el contrario, sepa como llevar a cabo la mantención de las funcionalidades disponibles.
+
