@@ -25,4 +25,11 @@ Dado que el sistema contempla roles con permisos diferenciados (lector, publicad
 
 El concern específico asociado a este atributo es **Authorization**, ya que define los criterios y mecanismos necesarios para evitar que usuarios sin privilegios actúen con permisos superiores o accedan a funcionalidades no autorizadas.
 
+# Diseño sobre los requisitos de cada Concern
+* **Configurability and Composability**: Flexibilidad y adaptabilidad del software. La arquitectura debe permitir la fácil configuración y composición de componentes. Esto se logra mediante el uso de módulos y componentes reutilizables que pueden ser fácilmente configurados y adaptados a nuevas necesidades sin requerir cambios significativos en el código base.
+
+* **Ease of Operation**: Tener interfaces de usuario intuitivas y eficientes y que su diseño tenga la arquitectura, que debe soportar un diseño que minimice la complejidad operativa, permitiendo una navegación fácil y rápida. Esto se logra mediante la implementación de interfaces de usuario claras y directas, con accesos rápidos a las funciones más utilizadas.
+
+* **Authorization**: Control riguroso de accesos basado en roles. La arquitectura debe permitir definir y aplicar políticas de autorización que limiten el acceso a funcionalidades y datos según el rol del usuario (lector, publicador, administrador). Esto se logra mediante la implementación de un sistema de control de acceso basado en roles (RBAC), donde cada acción o recurso del sistema esté claramente asociado a permisos específicos, asegurando que los usuarios solo puedan realizar operaciones autorizadas para su nivel de privilegio.
+
 # Trade-offs
