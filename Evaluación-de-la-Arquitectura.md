@@ -44,7 +44,7 @@ El concern específico asociado a este atributo es **Authorization**, ya que def
 
 1. Complicación de la experiencia de usuario: Si la seguridad añade demasiados pasos al flujo de trabajo del usuario, podría hacer que el sistema sea menos atractivo y más difícil de usar.
 
-2.Resistencia de los usuarios: Los usuarios podrían buscar formas de evitar las medidas de seguridad si consideran que estas interfieren con su productividad.
+2. Resistencia de los usuarios: Los usuarios podrían buscar formas de evitar las medidas de seguridad si consideran que estas interfieren con su productividad.
 
 ## Trade-off entre Velocidad de Desarrollo y Calidad del Código
 * Descripción: En el desarrollo de la plataforma web para creación y visualización de boletines, el equipo podría verse presionado por los plazos de entrega o demostraciones parciales. Para cumplir con estas fechas, es tentador priorizar la entrega rápida de funcionalidades visibles como la barra de filtrado por categoría o la lógica de control de acceso por tipo de usuario, dejando de lado prácticas de desarrollo estructurado.
@@ -56,3 +56,26 @@ El concern específico asociado a este atributo es **Authorization**, ya que def
 1. Implementaciones rápidas o poco estructuradas (por ejemplo, lógica de roles dispersa o duplicada) pueden funcionar inicialmente, pero con el tiempo se vuelven difíciles de modificar o escalar, especialmente si se desean agregar nuevos tipos de usuarios o criterios de filtrado.
 
 2. La ausencia de una arquitectura bien definida puede complicar futuras tareas como corregir errores, agregar validaciones específicas por rol, o ajustar filtros avanzados sin romper otras partes del sistema.
+
+## Trade-off entre Configurabilidad y Mantenibilidad
+
+* Descripción: La plataforma de boletines incorpora funcionalidades configurables como filtros por categoría, parámetros en base de datos para diferenciar usuarios, y posiblemente permisos ajustables o vistas personalizadas según el rol. Estas opciones mejoran la flexibilidad y experiencia del usuario al permitir una interacción más segmentada y relevante con el contenido.
+
+* Trade-off: A medida que se incrementan las opciones de configuración (por ejemplo, nuevos tipos de filtros, roles personalizables, o reglas dinámicas de publicación), también aumenta la complejidad del sistema. Cada nueva opción requiere pruebas específicas, mantenimiento continuo.
+
+* Riesgos asociados:
+
+1. Mantener un sistema con demasiadas configuraciones puede aumentar los errores y problemas de compatibilidad a lo largo del tiempo, haciendo que el sistema sea más difícil de actualizar o modificar en el futuro.
+
+2. La flexibilidad en la configuración puede llevar a problemas de consistencia en la experiencia del usuario si no se manejan adecuadamente las distintas combinaciones de configuraciones posibles (por ejemplo , ver boletines no deseados o no poder acceder a contenido relevante).
+
+## Trade-off entre Interfaz Personalizada por Rol y Complejidad de desarrollo
+
+* Descripción: El sistema cuenta  con múltiples perfiles de usuario, como lector, publicador y administrador, personalizar la interfaz y las funcionalidades según el rol puede contribuir a una experiencia más clara y enfocada para cada tipo de usuario, facilitando el uso del sistema conforme a sus responsabilidades.
+
+* Trade-off: Sin embargo, a medida que se incrementa el grado de personalización por rol, también aumenta la complejidad del desarrollo y mantenimiento. Esto implica gestionar múltiples flujos de navegación, condiciones en la lógica de presentación y pruebas específicas para cada perfil, lo cual puede impactar la velocidad de entrega y la estabilidad del sistema.
+
+* Riesgos asociados:
+1. La necesidad de contemplar diferentes vistas dependiendo del rol puede generar una base de código mucho mas extensa y mayores dependencias implicando una mayor dificultad de mantenimiento y mejora a futuro
+
+2. Las funcionalidad incorporadas deberán ser probadas para cada rol existente en el sistema , lo que aumenta los tiempos , tipos y costos de pruebas.
