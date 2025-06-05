@@ -42,9 +42,9 @@ El concern específico asociado a este atributo es **Authorization**, ya que def
 
 * Riesgos asociados: 
 
-1.-Complicación de la experiencia de usuario: Si la seguridad añade demasiados pasos al flujo de trabajo del usuario, podría hacer que el sistema sea menos atractivo y más difícil de usar.
+1. Complicación de la experiencia de usuario: Si la seguridad añade demasiados pasos al flujo de trabajo del usuario, podría hacer que el sistema sea menos atractivo y más difícil de usar.
 
-2.-Resistencia de los usuarios: Los usuarios podrían buscar formas de evitar las medidas de seguridad si consideran que estas interfieren con su productividad.
+2.Resistencia de los usuarios: Los usuarios podrían buscar formas de evitar las medidas de seguridad si consideran que estas interfieren con su productividad.
 
 ## Trade-off entre Velocidad de Desarrollo y Calidad del Código
 * Descripción: En el desarrollo de la plataforma web para creación y visualización de boletines, el equipo podría verse presionado por los plazos de entrega o demostraciones parciales. Para cumplir con estas fechas, es tentador priorizar la entrega rápida de funcionalidades visibles como la barra de filtrado por categoría o la lógica de control de acceso por tipo de usuario, dejando de lado prácticas de desarrollo estructurado.
@@ -53,6 +53,6 @@ El concern específico asociado a este atributo es **Authorization**, ya que def
 
 * Riesgos asociados:
 
-1.-Implementaciones rápidas o poco estructuradas (por ejemplo, lógica de roles dispersa o duplicada) pueden funcionar inicialmente, pero con el tiempo se vuelven difíciles de modificar o escalar, especialmente si se desean agregar nuevos tipos de usuarios o criterios de filtrado.
+1. Implementaciones rápidas o poco estructuradas (por ejemplo, lógica de roles dispersa o duplicada) pueden funcionar inicialmente, pero con el tiempo se vuelven difíciles de modificar o escalar, especialmente si se desean agregar nuevos tipos de usuarios o criterios de filtrado.
 
-2.-La ausencia de una arquitectura bien definida puede complicar futuras tareas como corregir errores, agregar validaciones específicas por rol, o ajustar filtros avanzados sin romper otras partes del sistema.
+2. La ausencia de una arquitectura bien definida puede complicar futuras tareas como corregir errores, agregar validaciones específicas por rol, o ajustar filtros avanzados sin romper otras partes del sistema.
