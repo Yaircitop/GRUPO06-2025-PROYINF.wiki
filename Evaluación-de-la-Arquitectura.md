@@ -33,3 +33,26 @@ El concern específico asociado a este atributo es **Authorization**, ya que def
 * **Authorization**: Control riguroso de accesos basado en roles. La arquitectura debe permitir definir y aplicar políticas de autorización que limiten el acceso a funcionalidades y datos según el rol del usuario (lector, publicador, administrador). Esto se logra mediante la implementación de un sistema de control de acceso basado en roles (RBAC), donde cada acción o recurso del sistema esté claramente asociado a permisos específicos, asegurando que los usuarios solo puedan realizar operaciones autorizadas para su nivel de privilegio.
 
 # Trade-offs
+
+## Trade-off entre Seguridad y Facilidad de Uso
+
+* Descripción: En sistemas con múltiples roles y funciones sensibles, como la creación y gestión de boletines, la seguridad es esencial para proteger la información, garantizar la integridad de los datos y limitar el acceso según el perfil del usuario. Esto suele implicar mecanismos como autenticación reforzada, validación de permisos y restricciones de acceso.
+
+* Trade-off: Sin embargo, aumentar la seguridad puede comprometer la facilidad de uso. Múltiples capas de autenticación, restricciones estrictas en las acciones y validaciones constantes pueden ralentizar el flujo de trabajo del usuario, dificultando la realización de tareas simples, especialmente para usuarios con menos experiencia técnica.
+
+* Riesgos asociados: 
+
+1.-Complicación de la experiencia de usuario: Si la seguridad añade demasiados pasos al flujo de trabajo del usuario, podría hacer que el sistema sea menos atractivo y más difícil de usar.
+
+2.-Resistencia de los usuarios: Los usuarios podrían buscar formas de evitar las medidas de seguridad si consideran que estas interfieren con su productividad.
+
+## Trade-off entre Velocidad de Desarrollo y Calidad del Código
+* Descripción: En el desarrollo de la plataforma web para creación y visualización de boletines, el equipo podría verse presionado por los plazos de entrega o demostraciones parciales. Para cumplir con estas fechas, es tentador priorizar la entrega rápida de funcionalidades visibles como la barra de filtrado por categoría o la lógica de control de acceso por tipo de usuario, dejando de lado prácticas de desarrollo estructurado.
+
+* Trade-off: Priorizar la velocidad puede comprometer la calidad interna del código. Esto se traduce en menos tiempo para implementar pruebas automatizadas, modularizar correctamente los componentes del frontend/backend, documentar el sistema o usar patrones de diseño adecuados para gestionar la lógica de roles o categorías de boletines.
+
+* Riesgos asociados:
+
+1.-Implementaciones rápidas o poco estructuradas (por ejemplo, lógica de roles dispersa o duplicada) pueden funcionar inicialmente, pero con el tiempo se vuelven difíciles de modificar o escalar, especialmente si se desean agregar nuevos tipos de usuarios o criterios de filtrado.
+
+2.-La ausencia de una arquitectura bien definida puede complicar futuras tareas como corregir errores, agregar validaciones específicas por rol, o ajustar filtros avanzados sin romper otras partes del sistema.
