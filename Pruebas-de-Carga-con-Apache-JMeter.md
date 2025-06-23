@@ -10,3 +10,14 @@ Para las pruebas de carga con Apache JMeter, se utilizó una de las APIs que fue
 Los resultados se muestran a continuación, junto con su respectivo análisis.
 
 # Prueba con 50 usuarios en 30s
+
+## Observaciones
+El gráfico muestra un tiempo de respuesta estable, comenzando alrededor de 560 ms y luego descendiendo a un rango entre 210 y 140 ms.
+El pico inicial de 560 ms puede deberse al arranque en frío de la base de datos y a la inicialización de la caché del sistema, lo que genera un tiempo de respuesta mayor al inicio. Posteriormente, el sistema se estabiliza y mantiene tiempos de respuesta dentro de rangos normales.
+
+## Conclusión
+La aplicación maneja correctamente la carga de 50 usuarios concurrentes, presentando un inicio ligeramente lento, pero manteniéndose estable y con tiempos de respuesta bajos después de la fase inicial.
+
+## Grafico
+![50_Usuarios_Recurrentes](https://github.com/user-attachments/assets/b466d3ac-a18b-443e-a97d-b23474170e44)
+
