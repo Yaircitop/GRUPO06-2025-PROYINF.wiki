@@ -79,3 +79,17 @@ Se le asignan 8 story Points a la HU005
 | HU001 - Integración con redes sociales         | 2  SP        |
 | HU003 - Previsualización del boletín           | 1  SP        |
 ---
+
+### Actualización de Estimaciones para Hito 5
+
+Dadas las estimaciones entregadas en el hito 2 y lo que hemos aprendido a lo largo del curso, como grupo creemos que, si bien las estimaciones fueron coherentes, están algo sobreestimadas y la escala utilizada no es la más adecuada debido a la gran diferencia entre la tarea menos prioritaria y la más prioritaria (1 vs 13). Por lo tanto, proponemos una nueva escala de estimación, asignando valores entre 1 y 10 y homologando dichos valores a Story Points. Con base en esto, las nuevas estimaciones que realizamos con la escala ajustada, sumadas al trabajo que ya realizamos al priorizar las tareas más importantes, son las siguientes:
+
+| Historia de Usuario                            | Story Points |
+|------------------------------------------------|--------------|
+| HU004 - Gestión de roles y servicios           | 10 SP        |
+| HU005 - Clasificación de Información           | 8  SP        |
+| HU002 - Importación de datos externos          | 6  SP        |
+| HU001 - Integración con redes sociales         | 4  SP        |
+| HU003 - Previsualización del boletín           | 2  SP        |
+---
+
