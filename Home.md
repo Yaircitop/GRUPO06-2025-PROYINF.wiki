@@ -11,6 +11,7 @@ Los elementos trabajados son los siguientes:
 * [Estimaciones esfuerzo necesario](Estimaciones)
 * [Pruebas Unitarias](https://github.com/Yaircitop/GRUPO06-2025-PROYINF/wiki/Pruebas-unitarias)
 * [Evaluación de la Arquitectura](https://github.com/Yaircitop/GRUPO06-2025-PROYINF/wiki/Evaluaci%C3%B3n-de-la-Arquitectura)
+* [Prueba de Carga](https://github.com/Yaircitop/GRUPO06-2025-PROYINF/wiki/Pruebas-de-Carga-con-Apache-JMeter)
 ## 2024
 * [Objetivos y criterios de éxito](Objetivos-y-criterios-de-éxito)
 * [Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
